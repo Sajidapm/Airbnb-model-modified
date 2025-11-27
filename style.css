@@ -1,0 +1,157 @@
+.body
+{
+    background-color:azure;
+}
+.header
+{
+    background-color:white;
+    
+}
+.logoimage
+{
+width: 30px;
+height: 30px;
+}
+
+.home
+{ 
+     display: flex;
+    padding-left: 10%;
+
+}
+
+.exp
+{
+display: flex;
+padding-left: 2rem;
+padding-right: 2rem;
+
+}
+.search1{
+    width: 70%;
+}
+.aligndiv
+{  
+    width: 70vw;
+    margin-left:10%;
+    margin-right: 10%;
+    color: black;
+    font-size: 12px;
+    
+}
+
+
+.alignsubdiv{
+    width: 30vw;
+}
+.bar{
+    width: 1px;
+    height: 30px;
+
+}
+.searchbutton
+{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background-color:red ;
+    align-content: center;
+    padding-left:1rem;
+}
+.search{
+margin-left: 5rem;
+margin-right: 5rem;
+}
+.width
+{
+    width:70vw;
+    height: 4rem;
+}
+.div1{
+    display: flex;
+    
+    align-items: center;
+    flex-wrap:wrap;
+
+  }
+  .div1 img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #ff3d0036;
+    border-radius: 13px;
+    margin: 4px;
+
+  }
+  .maincontent
+  {
+    padding-bottom: 15rem;
+  }
+  .none
+{
+    display:none;
+  }
+  
+  #menucontent
+{
+    display: none;
+    width: 15rem;
+    height: 20rem;
+    
+}
+
+  .menubutton
+  {
+    display: inline-block;
+    cursor: pointer;
+  }
+
+
+.round
+{
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+}
+
+@media screen and (min-width:744px)  {
+    .search{
+        display: none;
+        
+    }
+.smallscreencenter
+{
+    display: none;
+}}
+@media screen and (max-width:949px) {
+.air{
+    display: none;
+}
+    
+}
+@media screen and (max-width:1000px)
+{
+    
+    .becom{
+        display: none;
+    }
+}
+@media screen and (max-width:743px) 
+{
+    .center 
+    {
+        display: none;
+    }
+    .search1
+    {
+        display: none;
+    }
+    .logo
+    {
+        display: none;
+    }
+    .last{
+        display: none;
+    }
+    
+}
